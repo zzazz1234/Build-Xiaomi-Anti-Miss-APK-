@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.HyperNotif" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#C2410C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#F8FAFC</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
